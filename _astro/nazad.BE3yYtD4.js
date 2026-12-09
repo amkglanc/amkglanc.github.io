@@ -1,0 +1,1 @@
+function e(e){let t=!1,n=()=>{t&&(t=!1,e.open&&e.close())},r=()=>{t&&(t=!1,history.back())};return window.addEventListener(`popstate`,n),e.addEventListener(`close`,r),{otvoren(){t||=(history.pushState({uvecano:!0},``),!0)},zamenjen(){t=!1},razvezi(){window.removeEventListener(`popstate`,n),e.removeEventListener(`close`,r)}}}export{e as t};

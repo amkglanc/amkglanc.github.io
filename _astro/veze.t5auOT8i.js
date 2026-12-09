@@ -1,0 +1,1 @@
+var e=e=>e.replace(/[^\d+]/g,``);function t(t){return`tel:${e(t)}`}function n(t){return`viber://chat?number=${encodeURIComponent(e(t))}`}function r(t,n){let r=`https://wa.me/${e(t).replace(`+`,``)}`;return n?`${r}?text=${encodeURIComponent(n)}`:r}export{n,r,t};

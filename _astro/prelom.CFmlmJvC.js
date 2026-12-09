@@ -1,0 +1,1 @@
+function e(e){return e.replace(t,`$1$2\xA0`).replace(t,`$1$2\xA0`).replace(/(\d) (?=[\p{L}²³%])/gu,`$1\xA0`).replace(/ (?=–)/g,`\xA0`)}var t=/(^|[\s„(])([iuaoskvz]) /giu;export{e as t};
